@@ -1,0 +1,6032 @@
+[
+  {
+    "id": 1,
+    "scenarioId": 17,
+    "scenario": "Xe buýt lấn làn đường vượt ẩu tại ngã tư có đèn giao thông.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy rẽ trái"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt vượt sai"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe buýt phía sau tăng tốc bất thường"
+          },
+          {
+            "id": "b",
+            "text": "Có vật cản trên đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đi ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt lấn làn vượt trong điều kiện không an toàn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đầu xe buýt tới cột biển báo"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc độ để tránh đối đầu, giữ hướng xe ổn định"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "scenarioId": 51,
+    "scenario": "Xe tải bật đèn cảnh báo đi ngược đường ở làn bên phải cao tốc.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe buýt vượt"
+          },
+          {
+            "id": "b",
+            "text": "Xe đi ngược chiều"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường hai chiều không có dải phân cách"
+          },
+          {
+            "id": "b",
+            "text": "Mặt đường xấu, lồi lõm"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con vật bắt đầu băng qua"
+          },
+          {
+            "id": "b",
+            "text": "Xe đối diện lấn sang phần đường của bạn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và đi sát về bên phải"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe tải chạy ngược chiều (xe của bạn chuẩn bị lướt qua biển báo chỉ dẫn)"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "scenarioId": 57,
+    "scenario": "Xe con phía trước giảm tốc độ và chuyển sang làn xe bạn do gặp đoạn đường đang sửa chữa phía trước.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy vượt đèn"
+          },
+          {
+            "id": "b",
+            "text": "Đường đang thi công"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có biển báo công trường"
+          },
+          {
+            "id": "b",
+            "text": "Có trẻ chơi ở lề đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xuất hiện rào chắn hoặc vật cản"
+          },
+          {
+            "id": "b",
+            "text": "Con vật bắt đầu băng qua"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đèn đỏ trên hàng rào công trường xuất hiện sau khi xe con màu đỏ chuyển sang làn đường bên trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và đi đúng hướng dẫn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "scenarioId": 61,
+    "scenario": "Xe con từ đường nhánh nhập làn nguy hiểm cắt qua đầu xe bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con nhập làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe môi trường dừng"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có trẻ gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Đường nhập làn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đi vào làn chính"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải lấn làn để vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi xe con màu trắng chuyển sang làn bên trái, bánh xe bên trái đè vạch kẻ đường"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "scenarioId": 6,
+    "scenario": "Xe buýt lấn làn để vượt xe tại ngã ba.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe buýt vượt"
+          },
+          {
+            "id": "b",
+            "text": "Xe đi ngược chiều"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe buýt phía sau tăng tốc, áp sát"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước đi sát vạch kẻ đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xuất hiện vật cản"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt lấn sang làn của bạn để vượt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe buýt bắt đầu đánh lái sang trái tránh xe con (bánh xe bên trái xe buýt gần đè vạch sơn tim đường)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc nhẹ để tạo khoảng trống, giữ hướng lái ổn định và quan sát gương"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "scenarioId": 26,
+    "scenario": "Tránh xe tại khu vực công trình sửa đường xuất hiện sau khúc cua.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường đang thi công"
+          },
+          {
+            "id": "b",
+            "text": "Bò qua đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có biển báo công trường từ xa"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước dừng lâu bất thường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con đánh lái rẽ trái"
+          },
+          {
+            "id": "b",
+            "text": "Xuất hiện vật cản hoặc công nhân làm việc"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con màu trắng bắt đầu xuất hiện bên trái công trường"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc sâu, đi đúng làn tạm và chú ý người điều tiết"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "scenarioId": 78,
+    "scenario": "Đèn vừa chuyển xanh, đột ngột xe mô tô làn trái phía trước cố vượt đèn đỏ cắt qua trước đầu xe .",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải phanh gấp"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy vượt đèn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giao lộ"
+          },
+          {
+            "id": "b",
+            "text": "Có đàn vật nuôi gần đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lấn sang làn của bạn"
+          },
+          {
+            "id": "b",
+            "text": "Xe vượt đèn tín hiệu"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi xe mô tô vượt đèn đỏ rẽ trái (bánh xe trước xe mô tô đến vạch kẻ đường cho người đi bộ)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "scenarioId": 41,
+    "scenario": "Xe con làn đối diện rẽ nhanh cắt qua đầu xe bạn tại ngã ba.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con rẽ trái nhanh"
+          },
+          {
+            "id": "b",
+            "text": "Bò qua đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giao lộ phía trước, xe có xu hướng tăng tốc"
+          },
+          {
+            "id": "b",
+            "text": "Đường cong nguy hiểm"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đi vào làn chính"
+          },
+          {
+            "id": "b",
+            "text": "Xe con đánh lái rẽ trái với tốc độ cao"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con ngược chiều bật xi nhan trái và rẽ trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và quan sát hướng di chuyển của xe"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "scenarioId": 44,
+    "scenario": "Phía sau làn phải có xe con vượt lên và chuyển làn cắt ngang nguy hiểm trước mặt xe bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đạp sang đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe con vượt ẩu"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường hẹp, xe phía trước tăng tốc"
+          },
+          {
+            "id": "b",
+            "text": "Tầm nhìn giảm"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lấn sang làn của bạn"
+          },
+          {
+            "id": "b",
+            "text": "Xe con lấn sang làn ngược chiều để vượt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con màu trắng bật xi nhan trái và vượt lên chuyển làn sang trái, bánh xe bên trái đè vạch kẻ đường"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và giữ đúng phần đường"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "scenarioId": 45,
+    "scenario": "Xe tải ở làn phải vượt lên và đột ngột chuyển làn sang làn giữa làm xe phía trước phải phanh gấp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải vượt"
+          },
+          {
+            "id": "b",
+            "text": "Đèn đỏ chuyển xanh"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải phía trước có dấu hiệu tăng tốc"
+          },
+          {
+            "id": "b",
+            "text": "Khu vực nông thôn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ chạy ra bất ngờ"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải lấn làn để vượt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe tải lấn làn, bánh xe tải đè vạch kẻ đường"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và quan sát"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "scenarioId": 30,
+    "scenario": "Đường nông thôn, xe đi gặp đàn bò đang đứng giữa đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Người đi bộ phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Bò đứng giữa đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khu vực nông thôn ít rào chắn"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải che khuất tầm nhìn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Động vật đứng trên phần đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe đối diện lao nhanh"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sau biển báo gia súc, khi đi qua khúc cua chú ý khi thấy 2 con bò xuất hiện sau đống rơm bên phải"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc sâu, bấm còi nhẹ nếu cần để cảnh báo"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "scenarioId": 13,
+    "scenario": "Người đi xe đạp từ vỉa hè bất ngờ đi xuống đường để sang đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đạp sang đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe con xin vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khu vực nông thôn"
+          },
+          {
+            "id": "b",
+            "text": "Có người đi xe đạp gần mép đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đạp bắt đầu đi xuống lòng đường"
+          },
+          {
+            "id": "b",
+            "text": "Khó quan sát xa"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe đạp bắt đầu đi xuống lòng đường"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc sớm, không bấm còi gấp, giữ khoảng cách để họ sang hết"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "scenarioId": 18,
+    "scenario": "Gặp tài xế đang dừng đỗ ven đường đột ngột mở cửa xe.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe mở cửa ven đường"
+          },
+          {
+            "id": "b",
+            "text": "Đường cong liên tiếp"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tầm nhìn giảm"
+          },
+          {
+            "id": "b",
+            "text": "Có xe đỗ sát lề phải"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đạp đi ra thiếu quan sát"
+          },
+          {
+            "id": "b",
+            "text": "Cửa xe bất ngờ mở ra"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe ô tô con mở hé cửa"
+          },
+          {
+            "id": "b",
+            "text": "Giữ khoảng cách rộng với xe đỗ, giảm tốc khi đi sát"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "scenarioId": 60,
+    "scenario": "Xe 16 chỗ từ làn đường khẩn cấp đi ra vào làn xe bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe 16 chỗ vào làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Mặt đường xấu"
+          },
+          {
+            "id": "b",
+            "text": "Xe lớn ở đường bên"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ bước ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe chuyển vào làn của bạn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe 16 chỗ xi nhan chuyển sang làn bên trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "scenarioId": 42,
+    "scenario": "Tại ngã tư, đèn xanh, xe bạn bắt đầu di chuyển có xe máy rẽ cắt ngang đầu xe bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ em sang đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy rẽ trái"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có biển báo công trường từ xa"
+          },
+          {
+            "id": "b",
+            "text": "Có phương tiện phía trước bật tín hiệu rẽ"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy bắt đầu chuyển hướng sang trái"
+          },
+          {
+            "id": "b",
+            "text": "Xe đối diện xuất hiện"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe máy ở ngã tư bên phải chạy qua khỏi cây cổ thụ"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và theo dõi hướng rẽ"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "scenarioId": 31,
+    "scenario": "Đường nông thôn, gặp đàn bò đi từ dưới vệ đường băng qua đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bò di chuyển qua đường"
+          },
+          {
+            "id": "b",
+            "text": "Đường nhiều ổ gà"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có đàn vật nuôi gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Tầm nhìn hạn chế"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Không nhìn rõ"
+          },
+          {
+            "id": "b",
+            "text": "Con vật bắt đầu băng qua"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sau biển báo gia súc, bên trái có đóng rơm (Khi càng A của xe bạn đến ½ đóng rơm đầu tiên bên trái)"
+          },
+          {
+            "id": "b",
+            "text": "Dừng hoặc đi rất chậm, không tăng tốc ép qua"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "scenarioId": 23,
+    "scenario": "Xe ô tô đối diện lấn làn vượt xe đang có tín hiệu dừng khẩn cấp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đạp từ đường nhánh"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải dừng che khuất"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giao lộ"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải dừng giữa đường gây khuất tầm nhìn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe khác lấn làn để tránh"
+          },
+          {
+            "id": "b",
+            "text": "Xe băng ngang"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con lấn làn sang trái tránh xe tải (bánh xe bên trái của xe con gần tới vạch sơn tim đường)"
+          },
+          {
+            "id": "b",
+            "text": "Không vượt ngay, giảm tốc và quan sát trước khi di chuyển tiếp"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "scenarioId": 32,
+    "scenario": "Người đi bộ băng qua đường lúc chập tối ngay trước xe của bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ em sang đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt xin đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lớn ở đường bên"
+          },
+          {
+            "id": "b",
+            "text": "Gần trường học, khu dân cư"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ bước xuống đường không quan sát"
+          },
+          {
+            "id": "b",
+            "text": "Không nhìn rõ"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc sớm, luôn sẵn sàng dừng và nhường đường"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy đèn phanh xe con phía trước sáng"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "scenarioId": 86,
+    "scenario": "Xe con đi phía trước giảm tốc và chuyển làn đột ngột để tránh chướng ngại vật.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước chuyển làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe taxi dừng đón khách"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có tín hiệu cảnh báo trên đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe taxi chạy chậm gần lề đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe dừng lại đột ngột"
+          },
+          {
+            "id": "b",
+            "text": "Xe taxi giảm tốc, chuyển làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và quan sát người lên xuống"
+          },
+          {
+            "id": "b",
+            "text": "Khi xe phía trước chuyển hướng sang trái"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "scenarioId": 93,
+    "scenario": "Xe con từ làn trong cùng bên trái lấn làn vượt ẩu để đi ra đường nhánh, va chạm với xe tải.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe buýt vượt"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước phanh liên tục"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có trẻ gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe chạy không đều"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Không nhìn rõ"
+          },
+          {
+            "id": "b",
+            "text": "Đèn phanh bật nhiều lần"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi xe màu đỏ bật xi nhan phải (sau khi đèn phanh tắt)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "scenarioId": 33,
+    "scenario": "Học sinh đi ra đường tại khu vực gần trường học.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ em chơi gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe con nhập làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có trẻ chơi ở lề đường"
+          },
+          {
+            "id": "b",
+            "text": "Khu vực nông thôn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tiến sát phía sau"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ chạy bất ngờ ra"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy người đi bộ và xe của bạn đi gần hết hàng rào màu xanh"
+          },
+          {
+            "id": "b",
+            "text": "Đi rất chậm, giữ chân phanh để xử lý kịp"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "scenarioId": 115,
+    "scenario": "Ban đêm, xe con phanh gấp tránh xe máy từ ngõ lao ra, xe khách không làm chủ tốc độ đã đâm trực diện vào xe con.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải tránh vật cản"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước đi ban đêm"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đối diện có tín hiệu đèn"
+          },
+          {
+            "id": "b",
+            "text": "Ánh sáng yếu"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tầm nhìn kém"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải đánh lái tránh"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi đèn phanh xe con sáng"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "scenarioId": 14,
+    "scenario": "Tình huống nguy hiểm khi gặp xe tải lớn đi qua hầm chui dân sinh.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường hẹp có xe đối diện"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khu dân cư"
+          },
+          {
+            "id": "b",
+            "text": "Đường hẹp, không đủ cho 2 xe tránh nhau dễ dàng"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đối diện tiến vào đoạn đường hẹp cùng lúc"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ bước ra"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc về mức an toàn, chủ động nhường nếu cần để tránh xung đột"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy đầu xe tải bắt đầu xuất hiện ở cống hẹp"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "scenarioId": 80,
+    "scenario": "Xe mô tô vượt lên đột ngột giảm tốc và chuyển sang làn xe bạn để tránh chướng ngại vật trên đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ chạy ra đường"
+          },
+          {
+            "id": "b",
+            "text": "Đường ổ gà"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Mặt đường xấu"
+          },
+          {
+            "id": "b",
+            "text": "Có biển báo công trường từ xa"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cửa xe bất ngờ mở ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước né tránh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi xe mô tô bật xi nhan chuyển sang bên trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "scenarioId": 39,
+    "scenario": "Xe tải từ đường nhánh nhập làn nguy hiểm.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lùi trên cao tốc"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải sang đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giao lộ rộng"
+          },
+          {
+            "id": "b",
+            "text": "Đường nhập làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải di chuyển vào làn chính"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải băng ngang"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi bánh trước xe tải ngay vạch kẻ đường"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc và ưu tiên nhường vì xe lớn khó dừng"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "scenarioId": 64,
+    "scenario": "Phía trước đường cong xuất hiện xe tải đi đối diện làm xe khách phía trước giảm tốc độ đột ngột.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sương mù tiếp"
+          },
+          {
+            "id": "b",
+            "text": "Đường đèo núi"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường quanh co, dốc"
+          },
+          {
+            "id": "b",
+            "text": "Có vật che tầm nhìn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đối diện xuất hiện"
+          },
+          {
+            "id": "b",
+            "text": "Tầm nhìn bị khuất"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi đèn phanh xe khách phía trước sáng"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "scenarioId": 3,
+    "scenario": "Xe phía trước phanh gấp để tránh xe buýt đang dừng tại bến xe buýt.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải cắt đầu"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt dừng phía trước"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường nhập làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt đang dừng tại điểm đón trả khách"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Quan sát khó khăn"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước phanh lại hoặc người có thể bước ra từ đầu xe buýt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giữ khoảng cách rộng hơn bình thường, giảm tốc và quan sát hai bên đầu xe buýt đề phòng người đi bộ"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy đèn phanh xe đang chạy phía trước sáng"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "scenarioId": 73,
+    "scenario": "Xe con lấn làn xe bạn để vượt xe tải trên đường núi ngay tại đoạn đường quanh co.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường cong khuất"
+          },
+          {
+            "id": "b",
+            "text": "Xe đạp sang đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có làn đường nhập"
+          },
+          {
+            "id": "b",
+            "text": "Có vật che tầm nhìn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Không thấy phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Xe đạp bất ngờ lao ra từ bên hông"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi phát hiện xe con vượt ẩu ở khúc cua"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "scenarioId": 82,
+    "scenario": "Xe tải lớn ở làn đường ngược chiều lấn làn xe bạn để vượt qua xe buýt.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường đang thi công"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước dừng đột ngột"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giao cắt"
+          },
+          {
+            "id": "b",
+            "text": "Khoảng cách giữa các xe bị thu hẹp"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước dừng lại"
+          },
+          {
+            "id": "b",
+            "text": "Xe băng ngang"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc kịp thời, giữ khoảng cách an toàn để tránh va chạm"
+          },
+          {
+            "id": "b",
+            "text": "Khi vừa thấy đầu xe tải xuất hiện sau xe khách"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "scenarioId": 34,
+    "scenario": "Gặp xe khách tại đoạn đường cong vào cua chiếm hết làn đường tại khu vực đường hẹp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải sang đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe khách vượt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe khách phía sau tăng tốc"
+          },
+          {
+            "id": "b",
+            "text": "Công trường kéo dài"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải đánh lái tránh"
+          },
+          {
+            "id": "b",
+            "text": "Xe khách lấn làn để vượt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe khách màu đỏ xuất hiện (đầy đủ xe)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc nhẹ, giữ ổn định để họ vượt an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "scenarioId": 8,
+    "scenario": "Xe đạp bất ngờ đi ra từ đường nhánh tại ngã ba.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lùi trên cao tốc"
+          },
+          {
+            "id": "b",
+            "text": "Xe đạp từ đường nhánh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đang dừng tại giao lộ"
+          },
+          {
+            "id": "b",
+            "text": "Có lối nhỏ hoặc ngõ khuất bên đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đạp bất ngờ lao ra từ bên hông"
+          },
+          {
+            "id": "b",
+            "text": "Xe vượt đèn tín hiệu"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe đạp tiến sát giao lộ chuẩn bị sang đường (xe của bạn bắt đầu khuất vạch người đi bộ sang đường)"
+          },
+          {
+            "id": "b",
+            "text": "Quan sát hai bên liên tục, giảm tốc sâu và giữ khoảng cách phòng va chạm ngang"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "scenarioId": 27,
+    "scenario": "Xe khách bật đèn cảnh báo dừng giữa ngã tư để đón khách.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy rẽ trái"
+          },
+          {
+            "id": "b",
+            "text": "Đèn đỏ chuyển xanh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đang dừng tại giao lộ"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt bật tín hiệu xin chuyển làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Một xe mở cửa đột ngột"
+          },
+          {
+            "id": "b",
+            "text": "Đèn tín hiệu chuyển sang xanh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe khách phía trước bật đèn dừng khẩn cấp"
+          },
+          {
+            "id": "b",
+            "text": "Không đi ngay, quan sát hai bên rồi mới tăng tốc theo đúng quy định"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "scenarioId": 19,
+    "scenario": "Tài xế xe dừng bên đường đang mở cửa xe.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường đèo núi"
+          },
+          {
+            "id": "b",
+            "text": "Xe mở cửa phía ngược chiều"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lớn di chuyển gần làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe đỗ bên kia đường, có dấu hiệu hoạt động"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ánh đèn hoặc chuyển động bất thường từ xe đó"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ chạy ra bất ngờ"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Quan sát cả hai phía, giảm tốc đề phòng cửa mở hoặc người băng qua"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy đèn đầu xe ô tô con màu đỏ mở cửa (hoặc xe của bạn chạm vào đuôi xe con màu xanh)"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "scenarioId": 54,
+    "scenario": "Xe tải từ đường nhánh nhập vào cao tốc với tốc độ cao.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải nhập làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước bật xi nhan trái"
+          },
+          {
+            "id": "b",
+            "text": "Có làn đường nhập"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Không thấy phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải di chuyển vào làn chính"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi phát hiện xe tải đang chạy từ đường nhánh vào đường cao tốc (xe tải nằm giữa gương xe của bạn)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "scenarioId": 77,
+    "scenario": "Xe con từ làn phải (khuất tầm nhìn) cắt ngang qua các xe đang đi thẳng để sang đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường đang thi công"
+          },
+          {
+            "id": "b",
+            "text": "Xe con sang đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có xe đạp gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Giao cắt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe chuyển sang làn khác"
+          },
+          {
+            "id": "b",
+            "text": "Xe băng ngang"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi đầu xe con màu đỏ rẽ trái trước đầu xe 16 chỗ"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "scenarioId": 35,
+    "scenario": "Xe khách phía trước đột ngột phanh giảm tốc độ tránh xe đối diện tại đoạn đường cong.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe khách tránh xe khác"
+          },
+          {
+            "id": "b",
+            "text": "Đường cong ban ngày"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giao lộ rộng"
+          },
+          {
+            "id": "b",
+            "text": "Xe khách phía trước di chuyển bất thường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đi ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe khách đánh lái sang làn khác"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe tải xuất hiện (đầy đủ xe)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc và tăng khoàng cách để tránh bị ép"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "scenarioId": 10,
+    "scenario": "Xe ô tô bất ngờ đi nhanh ra từ đường nhánh bên trái tại ngã ba.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con bên trái đi ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước lùi"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải chở hàng"
+          },
+          {
+            "id": "b",
+            "text": "Có giao cắt bên trái nhưng tầm nhìn hạn chế"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải lấn làn để vượt"
+          },
+          {
+            "id": "b",
+            "text": "Xe con tiến ra và có thể cắt ngang đầu xe bạn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc chủ động, giữ chân phanh và sẵn sàng dừng nếu xe kia không nhường"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe con xuất hiện tại ngã ba bên trái"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "scenarioId": 36,
+    "scenario": "Đường nông thôn, xuất hiện xe máy đi ra từ ngõ bên phải.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy từ ngõ đi ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe chuyển làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khu dân cư đông"
+          },
+          {
+            "id": "b",
+            "text": "Có nhiều ngõ nhỏ"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ chạy ra bất ngờ"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy lao ra nhanh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe mô tô đi từ trong ngõ ra"
+          },
+          {
+            "id": "b",
+            "text": "Quan sát hai bên liên tục và giảm tốc từ trước"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "scenarioId": 55,
+    "scenario": "Cao tốc, xe tải đột ngột giảm tốc và chuyển sang làn xe của bạn do gặp xe đang gặp sự cố trên đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải tránh vật cản"
+          },
+          {
+            "id": "b",
+            "text": "Dê đứng ven đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có đàn vật nuôi gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Có vật cản trên đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đạp đi xuống đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải đánh lái tránh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe ô tô 16 chỗ xuất hiện ở ngã ba bên phải"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "scenarioId": 1,
+    "scenario": "Người đi bộ sang đường bị khuất sau xe tải.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Người đi bộ sau xe tải"
+          },
+          {
+            "id": "b",
+            "text": "Xe đạp sang đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lớn di chuyển gần làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải lớn phía trước che khuất hoàn toàn tầm nhìn bên phải"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước né tránh"
+          },
+          {
+            "id": "b",
+            "text": "Người đi bộ bất ngờ bước ra từ sau xe tải"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy người đi bộ bắt đầu xuất hiện sau đuôi xe tải"
+          },
+          {
+            "id": "b",
+            "text": "Chủ động rà phanh trước khi vượt qua điểm khuất, hạ tốc độ sâu, giữ khoảng cách an toàn và ưu tiên nhường đường"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "scenarioId": 67,
+    "scenario": "Xe ô tô phía trước phanh gấp do có động vật hoang dã đứng ven đường",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dê đứng ven đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải sang đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lớn di chuyển gần làn"
+          },
+          {
+            "id": "b",
+            "text": "Khu vực nông thôn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe cứu thương tiến đến gần"
+          },
+          {
+            "id": "b",
+            "text": "Dê có thể lao ra"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi đèn phanh của xe con màu xanh phía trước bắt đầu sáng"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "scenarioId": 37,
+    "scenario": "Đường nông thôn, nhóm xe đạp đi ra từ ngõ bên phải.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe chuyển làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe đạp từ ngõ đi ra"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khu dân cư đông"
+          },
+          {
+            "id": "b",
+            "text": "Có trẻ chơi ở lề đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe khác lấn làn để vượt"
+          },
+          {
+            "id": "b",
+            "text": "Xe đạp đi ra thiếu quan sát"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc sâu vì xe đạp khó kiểm soát"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe đạp đi từ trong ngõ đi ra"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "scenarioId": 65,
+    "scenario": "Đường đèo dốc ban đêm gần đoạn đường cong, đột ngột tại khúc cua có xe khách lấn làn vượt xe tải lớn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe bê tông lấn làn"
+          },
+          {
+            "id": "b",
+            "text": "Đường cong ban đêm"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía sau bật tín hiệu xin vượt"
+          },
+          {
+            "id": "b",
+            "text": "Tầm nhìn hạn chế"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Không quan sát rõ phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải chuyển hướng tránh vật cản"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy ánh sáng của xe đi ngược chiều qua khúc cua, đồng thời biển báo đường cong nguy hiểm giữa trên xe của bạn"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và bật tín hiệu cảnh báo"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "scenarioId": 47,
+    "scenario": "Xe cấp cứu xin đường, xe con bên trái tăng tốc vượt lên và chuyển làn cắt qua đầu xe của bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe cứu thương"
+          },
+          {
+            "id": "b",
+            "text": "Xe mở cửa ven đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nghe thấy tín hiệu còi ưu tiên"
+          },
+          {
+            "id": "b",
+            "text": "Tầm nhìn giảm"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bò di chuyển qua đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe cứu thương tiến đến gần"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, bật tín hiệu cảnh báo và nhường đường theo quy định"
+          },
+          {
+            "id": "b",
+            "text": "Khi nhìn thấy xe con bên kính trái xe của bạn"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "scenarioId": 76,
+    "scenario": "Em bé đột ngột chạy ra đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ chạy ra đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy rẽ trái"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải chở hàng"
+          },
+          {
+            "id": "b",
+            "text": "Có trẻ gần đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy lao ra nhanh"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ chạy ra bất ngờ"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi trẻ em chạy băng qua phần đường xe chạy"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "scenarioId": 46,
+    "scenario": "Xe ô tô con ở làn bên trái vượt lên và chuyển làn phải cắt qua nguy hiểm trước đầu xe bạn để rẽ ra đường gom.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con xin vượt"
+          },
+          {
+            "id": "b",
+            "text": "Rẽ ra đường gom"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía sau bật tín hiệu xin vượt"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải lớn có thể chuyển làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con màu trắng vượt lên chuyển làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe tiến sát phía sau"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con màu trắng bật xi nhan phải và vượt lên chuyển làn sang phải, bánh xe bên phải xe con đè vạch kẻ đường"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và quan sát gương"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "scenarioId": 62,
+    "scenario": "Xe con đi ngược chiều nguy hiểm tại làn đường tốc độ cao nhất trên cao tốc.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đối diện nháy đèn"
+          },
+          {
+            "id": "b",
+            "text": "Xe bê tông lấn làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có làn đường nhập"
+          },
+          {
+            "id": "b",
+            "text": "Xe đối diện có tín hiệu đèn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nháy đèn liên tục"
+          },
+          {
+            "id": "b",
+            "text": "Khó quan sát xa"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi xe con màu đỏ chạy ngược chiều nháy đèn"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và quan sát"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "scenarioId": 52,
+    "scenario": "Qua đoạn đường cong đột nhiên có xe tải đi lùi trong làn khẩn cấp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sương mù dày"
+          },
+          {
+            "id": "b",
+            "text": "Xe lùi trên cao tốc"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước di chuyển bất thường"
+          },
+          {
+            "id": "b",
+            "text": "Mặt đường xấu"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy bất ngờ đánh lái sang làn của bạn"
+          },
+          {
+            "id": "b",
+            "text": "Xe bật đèn lùi và di chuyển ngược"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe tải đang dừng ở làn dừng khẩn cấp (bãi nước trên đường gần chạm volant xe của bạn)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và chỉ dừng xe khi cần thiết"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "scenarioId": 7,
+    "scenario": "Xe phía trước phanh gấp tránh người đi bộ vượt đèn đỏ sang đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Người đi bộ phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Xe cứu thương"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Mặt đường xấu"
+          },
+          {
+            "id": "b",
+            "text": "Khu vực đông dân cư, gần vạch qua đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bò di chuyển qua đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước phanh lại hoặc có người chuẩn bị sang đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con bắt đầu xuất hiện ở bên phải tại ngã ba bên phải"
+          },
+          {
+            "id": "b",
+            "text": "Hạ tốc độ, giữ khoảng cách và chuẩn bị dừng hẳn nếu người đi bộ bước ra"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "scenarioId": 72,
+    "scenario": "Xe tải lấn làn đường xe bạn để vượt các xe khác trên đường núi thời tiết sương mù.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sương mù tiếp"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ em sang đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lớn phía trước bên cạnh"
+          },
+          {
+            "id": "b",
+            "text": "Tầm nhìn giảm"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khó quan sát xa"
+          },
+          {
+            "id": "b",
+            "text": "Không nhìn rõ"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi phát hiện thấy xe ngược chiều ở khúc cua"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "scenarioId": 24,
+    "scenario": "Xe tải lớn ở làn đối diện lấn làn vượt xe đang thu gom rác.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đèn đỏ chuyển xanh"
+          },
+          {
+            "id": "b",
+            "text": "Xe môi trường dừng"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe chuyên dụng hoạt động trên đường"
+          },
+          {
+            "id": "b",
+            "text": "Tầm nhìn giảm"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy bất ngờ chui ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía sau phải chuyển làn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con ngược chiều bật xi nhan trái và rẽ trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc và giữ khoảng cách để tránh va chạm bất ngờ"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "scenarioId": 84,
+    "scenario": "Xe con phía trước giảm tốc độ đột ngột và chuyển làn để tránh xe buýt đang dừng.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ em sang đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước bật tín hiệu rẽ trái"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe có xu hướng dịch sang trái"
+          },
+          {
+            "id": "b",
+            "text": "Xe lớn ở phía trước bên cạnh"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khó quan sát xa"
+          },
+          {
+            "id": "b",
+            "text": "Xe bật xi nhan trái"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đèn xi nhan trái xe con phía trước chớp lần hai"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "scenarioId": 103,
+    "scenario": "Phía trước đột nhiên có xe ô tô từ làn đối diện đi ngược chiều va chạm với xe con.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước dừng giữa đường"
+          },
+          {
+            "id": "b",
+            "text": "Có người điều tiết giao thông"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Không vào lề"
+          },
+          {
+            "id": "b",
+            "text": "Có làn đường nhập"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe dừng đột ngột"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ em sang đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi xe đỏ ngược chiều vừa lách qua trái và xe khách nằm giữa gờ giảm tốc"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "scenarioId": 28,
+    "scenario": "Xe ô tô phía trước đang đi, đột ngột phanh gấp khi gặp đường trơn trượt, vũng nước trên đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường trơn trượt"
+          },
+          {
+            "id": "b",
+            "text": "Người đi bộ sau xe tải"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có ngõ nhỏ"
+          },
+          {
+            "id": "b",
+            "text": "Có biển cảnh báo, mặt đường bóng"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải băng ngang"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước có dấu hiệu trượt hoặc phanh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đèn phanh xe con phía trước sáng"
+          },
+          {
+            "id": "b",
+            "text": "Giảm ga từ sớm, tránh phanh gấp và giữ khoảng cách dài hơn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "scenarioId": 12,
+    "scenario": "Xe mô tô lấn làn vượt ẩu nguy hiểm tại giao lộ.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con rẽ trái"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ em chơi gần đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có biển báo công trường"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước bật xi nhan trái"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vật rơi xuống đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe bắt đầu đánh lái qua hướng trái"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giữ khoảng cách lớn hơn, giảm tốc để tránh bị cắt đầu"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy mô tô màu đỏ vượt bên trái ngang với xe con (đèn xi nhan xe con tắt)"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "scenarioId": 58,
+    "scenario": "Xe tải phía trước giảm tốc độ, chuyển sang làn giữa do gặp đoạn đường đang sửa chữa phía trước.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường thi công tiếp"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ em sang đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có ngõ nhỏ"
+          },
+          {
+            "id": "b",
+            "text": "Công trường kéo dài"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước di chuyển chậm"
+          },
+          {
+            "id": "b",
+            "text": "Dê có thể lao ra"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe tải bắt đầu phanh xe (đèn phanh xe sáng)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "scenarioId": 29,
+    "scenario": "Trời mưa, ô tô phía trước phanh gấp để tránh xe mô tô tạt đầu khi gặp chướng ngại vật (tránh vũng nước); ổ gà.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường nhiều ổ gà"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải cắt đầu"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tầm nhìn hạn chế"
+          },
+          {
+            "id": "b",
+            "text": "Mặt đường xấu, lồi lõm"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước giảm tốc hoặc né"
+          },
+          {
+            "id": "b",
+            "text": "Cửa xe bất ngờ mở ra"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hạ tốc độ và đi thẳng ổn định, tránh đánh lái gấp"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy đèn phanh xe con phía trước sáng"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "scenarioId": 53,
+    "scenario": "Trên đường cao tốc ban đêm, đột nhiên có xe tải đi ngược chiều lại ở làn khẩn cấp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước lùi"
+          },
+          {
+            "id": "b",
+            "text": "Xe ngược chiều bị che khuất"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có xe lớn che khuất tầm nhìn phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Đường quanh co, dốc"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đi ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe đối diện bất ngờ xuất hiện"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi phát hiện xe tải đang chạy ngược chiều ở làn dừng khẩn cấp"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và quan sát"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "scenarioId": 2,
+    "scenario": "Người đi bộ vượt đèn đỏ sang đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe gắn máy chạy qua vạch người đi bộ"
+          },
+          {
+            "id": "b",
+            "text": "Người đi bộ qua dải phân cách"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe màu trắng phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Khu vực có dải phân cách, thường có người băng qua không đúng nơi"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Người đi bộ bước xuống phần đường xe chạy"
+          },
+          {
+            "id": "b",
+            "text": "Xe khách lấn làn để vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con màu trắng bắt đầu xuất hiện"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc từ sớm, quan sát hướng di chuyển của người đi bộ và dừng lại nếu họ tiếp tục sang đường"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "scenarioId": 112,
+    "scenario": "Xe khách 16 chỗ vượt ẩu qua xe đầu kéo va chạm với xe khách đang xuống dốc tốc độ cao, gây tai nạn liên hoàn giữa 3 xe tại km 12+400 đoạn qua phường Hương Hồ, Tp Huế.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước qua đường trơn"
+          },
+          {
+            "id": "b",
+            "text": "Đường đèo núi"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Lấn làn vượt ẩu"
+          },
+          {
+            "id": "b",
+            "text": "Mặt đường ướt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước phanh lại"
+          },
+          {
+            "id": "b",
+            "text": "Xe giảm tốc"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe ô tô 16 chỗ xuất hiện ở ngã ba bên phải"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "scenarioId": 25,
+    "scenario": "Xe ô tô khách bất ngờ đi ra từ nơi đỗ tại đường hẹp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ em chơi gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt xin đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe buýt bật tín hiệu xin chuyển làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải chở hàng"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe bắt đầu di chuyển sang làn đường của bạn"
+          },
+          {
+            "id": "b",
+            "text": "Xe khách lấn làn để vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe khách màu đỏ đang đậu nhá xi nhan"
+          },
+          {
+            "id": "b",
+            "text": "Chủ động giảm tốc để tạo khoảng trống an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "scenarioId": 99,
+    "scenario": "Hầm Hải Vân xe kéo rơmooc mất lái lấn làn đâm trực diện vào xe tải đi chiều ngược lại gây tai nạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước chuyển làn không tín hiệu"
+          },
+          {
+            "id": "b",
+            "text": "Vào hầm Hải Vân"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đi sát vạch"
+          },
+          {
+            "id": "b",
+            "text": "Xe kéo rơmooc phía trước chạy ngược chiều không làm chủ tốc độ"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Lấn làn gây nguy hiểm"
+          },
+          {
+            "id": "b",
+            "text": "Xe chuyển làn đột ngột"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi xe phía sau bắt đầu lấn sang trái vượt (thấy đủ 4 đèn)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "scenarioId": 74,
+    "scenario": "Xe ô tô phía trước phanh gấp để tránh đoàn xe đạp từ đường nhánh ra.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đạp sang đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có vật cản trên đường"
+          },
+          {
+            "id": "b",
+            "text": "Có xe đạp gần đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cửa xe bất ngờ mở ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe đạp đi xuống đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi đèn phanh xe tải sáng"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "scenarioId": 48,
+    "scenario": "Xe bạn có tín hiệu để chuyển làn trái thì có xe phía sau nháy pha liên tục để vượt.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe chuyển làn"
+          },
+          {
+            "id": "b",
+            "text": "Đường cong ban ngày"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khu dân cư"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước đi sát vạch kẻ đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe chuyển sang làn của bạn"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ chạy ra bất ngờ"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đèn báo xi nhan trong xe nháy 2 lần"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "scenarioId": 22,
+    "scenario": "Gặp xe ô tô 16 chỗ từ đường nhánh bên phải tại ngã ba đi ra với tốc độ nhanh.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe 16 chỗ từ nhánh"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy vượt đèn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường cong nguy hiểm"
+          },
+          {
+            "id": "b",
+            "text": "Có xe lớn chờ tại giao lộ"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bò di chuyển qua đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe bắt đầu tiến ra chiếm làn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc sớm vì xe lớn khó quan sát, sẵn sàng nhường"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe ô tô 16 chỗ xuất hiện ở ngã ba bên phải"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "scenarioId": 56,
+    "scenario": "Xe con đang dừng ở làn khẩn cấp xi nhan nhập làn trước xe bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường cong liên tiếp"
+          },
+          {
+            "id": "b",
+            "text": "Xe con xin đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có vật cản trên đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía sau áp sát"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có tín hiệu xin đường"
+          },
+          {
+            "id": "b",
+            "text": "Tầm nhìn bị khuất"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và quan sát"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy đầu xe con xi nhan xin nhập làn"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "scenarioId": 11,
+    "scenario": "Xe bồn bê tông từ đường nhánh lấn làn để rẽ tại ngã ba không có đèn giao thông có nhiều xe đang dừng đỗ.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải phanh gấp"
+          },
+          {
+            "id": "b",
+            "text": "Xe bê tông lấn làn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải lớn chiếm nhiều diện tích mặt đường"
+          },
+          {
+            "id": "b",
+            "text": "Giao cắt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe bê tông lấn sang phần đường của bạn"
+          },
+          {
+            "id": "b",
+            "text": "Khó quan sát xa"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe bồn xuất hiện tại ngã ba bên trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc và ép xe về phía an toàn (bên phải), tránh đi song song"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "scenarioId": 63,
+    "scenario": "Đàn gia súc từ bên đường đi ra cắt qua làn đường xe bạn tại khu vực cao tốc bị hỏng hộ lan.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bò qua đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải tránh vật cản"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khu vực nông thôn"
+          },
+          {
+            "id": "b",
+            "text": "Xe đối diện có tín hiệu đèn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải đánh lái tránh"
+          },
+          {
+            "id": "b",
+            "text": "Bò di chuyển qua đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi đàn bò bắt đầu đi vào phần đường xe chạy"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "scenarioId": 87,
+    "scenario": "Đi qua chỗ giao cắt với đường sắt ban đêm, không có đèn tín hiệu, phía sau xe con, đột nhiên có tàu đi tới.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe công nghệ dừng đột ngột"
+          },
+          {
+            "id": "b",
+            "text": "Tàu hoả chạy qua"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có thanh chắn ngang đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe di chuyển không ổn định"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe dừng để đón trả khách"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước phanh lại"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi xe lửa xuất hiện từ bên trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "scenarioId": 70,
+    "scenario": "Xe khách lấn làn vượt xe container ngay tại khúc cua trên đường núi.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường cong ban ngày"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải nhập làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải phía sau có dấu hiệu tăng tốc"
+          },
+          {
+            "id": "b",
+            "text": "Có biển cảnh báo"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tầm nhìn bị khuất"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía sau phải chuyển làn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi phát hiện thấy xe container xuất hiện ngược chiều ở khúc cua"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "scenarioId": 50,
+    "scenario": "Xe tải phía trước làn phải đột ngột tăng tốc và chuyển sang làn giữa làm xe con phía trước phanh gấp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe buýt xin đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải cắt đầu"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lớn phía trước bên cạnh"
+          },
+          {
+            "id": "b",
+            "text": "Có vật cản trên đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đột ngột chuyển hướng cắt ngang đầu xe"
+          },
+          {
+            "id": "b",
+            "text": "Xe đi vào làn chính"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe tải bật xi nhan trái và chuyển làn sang làn đường bên trái ở làn đường xe con đang chạy"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "scenarioId": 40,
+    "scenario": "Gần cổng làng, phía sau có xe mô tô lấn làn để vượt xe ô tô đang dừng đỗ.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy xuất hiện sau xe tải"
+          },
+          {
+            "id": "b",
+            "text": "Xe đạp từ ngõ ra"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có trẻ gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải che khuất tầm nhìn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy bất ngờ đi ra phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Không quan sát rõ phía trước"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Rà phanh trước khi vượt xe tải, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe mô tô xuất hiện phía sau xe tải"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "scenarioId": 59,
+    "scenario": "Xe container đang đi từ làn trái chuyển ra đường nhánh cắt qua làn đường xe bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải chuyển làn"
+          },
+          {
+            "id": "b",
+            "text": "Đường cong khuất"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có xe đạp gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Xe lớn phía trước"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe cứu thương tiến đến gần"
+          },
+          {
+            "id": "b",
+            "text": "Xe chuyển sang làn khác"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy bánh trước xe container đè vạch kẽ đường (xi nhan xe container nháy 2 lần)"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "scenarioId": 120,
+    "scenario": "Xe tải không làm chủ được tốc độ mất lái lao vào chợ dân sinh và va chạm với các xe đang đi phía trước.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước qua trường học"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước cùng chiều"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có xe phía chiều ngược lại"
+          },
+          {
+            "id": "b",
+            "text": "Có biển cảnh báo"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải phía trước nhá đèn xi nhan sau"
+          },
+          {
+            "id": "b",
+            "text": "Có học sinh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi đèn phanh xe container sáng"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và nhường đường cho người đi bộ"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "scenarioId": 71,
+    "scenario": "Đường núi, trời mưa, xe phía trước đột ngột dừng lại vì hỏng máy.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải cắt đầu"
+          },
+          {
+            "id": "b",
+            "text": "Đường cong liên tiếp"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường uốn lượn"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước dừng lâu bất thường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dê có thể lao ra"
+          },
+          {
+            "id": "b",
+            "text": "Khó quan sát xa"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi đèn phanh xe con màu trắng sáng"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "scenarioId": 43,
+    "scenario": "Trời mưa, xe con giảm nhanh tốc độ để tránh xe tải chuyển làn đột ngột tránh chướng ngại vật phía trước.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải tránh thi công"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khu vực có biển báo công trường"
+          },
+          {
+            "id": "b",
+            "text": "Giao lộ"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ em chạy ra bất ngờ"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải chuyển hướng tránh vật cản"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe tải bật xi nhan trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và quan sát"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "scenarioId": 68,
+    "scenario": "Đường núi, sương mù, có đàn bò đứng sát đường ngay sau đoạn đường cong.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con vượt ẩu"
+          },
+          {
+            "id": "b",
+            "text": "Sương mù dày"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tầm nhìn hạn chế"
+          },
+          {
+            "id": "b",
+            "text": "Xe lớn ở đường bên"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe vượt đèn tín hiệu"
+          },
+          {
+            "id": "b",
+            "text": "Quan sát khó khăn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và bật tín hiệu cảnh báo"
+          },
+          {
+            "id": "b",
+            "text": "Khi phát hiện thấy đàn bò ở đường cong (xe đi ngược chiều lướt qua kính trái xe bạn)"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "scenarioId": 9,
+    "scenario": "Xe ô tô làn đường đối diện lấn làn vượt xe tải đang dừng đỗ tại khu vực đông đúc.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con vượt phía trước"
+          },
+          {
+            "id": "b",
+            "text": "Trẻ em chơi gần đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước chạy không ổn định, có xu hướng tăng tốc"
+          },
+          {
+            "id": "b",
+            "text": "Khu dân cư"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy lao ra nhanh"
+          },
+          {
+            "id": "b",
+            "text": "Xe đó lấn sang làn đối diện để vượt"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Không tăng tốc theo, giảm ga và giữ khoảng cách để tránh tình huống dồn xe"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe con lấn làn sang trái, bánh xe bên trái của xe con đè vạch sơn tim đường"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "scenarioId": 21,
+    "scenario": "Xe ô tô phía trước dừng lại và lùi vào nơi đỗ tại khu vưc đường hẹp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe con rẽ trái"
+          },
+          {
+            "id": "b",
+            "text": "Xe phía trước lùi"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước dừng lâu bất thường"
+          },
+          {
+            "id": "b",
+            "text": "Khu dân cư"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước né tránh"
+          },
+          {
+            "id": "b",
+            "text": "Đèn lùi bật và xe bắt đầu di chuyển ngược"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đèn phanh xe con phía trước sáng"
+          },
+          {
+            "id": "b",
+            "text": "Dừng lại ở khoảng cách an toàn, không áp sát"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "scenarioId": 66,
+    "scenario": "Đi phía sau xe tải chở vật liệu không được chằng buộc cẩn thận.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Công trường kéo dài"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải làm rơi vật"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải chở hàng"
+          },
+          {
+            "id": "b",
+            "text": "Xe đối diện có tín hiệu đèn"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe khách lấn làn để tránh"
+          },
+          {
+            "id": "b",
+            "text": "Vật rơi xuống đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con ngược chiều bật xi nhan trái và rẽ trái"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "scenarioId": 15,
+    "scenario": "Xe phía trước phanh gấp để tránh xe chuyển làn rẽ trái tại ngã ba.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải phanh gấp"
+          },
+          {
+            "id": "b",
+            "text": "Đường nhiều ổ gà"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải phía trước ở khoảng cách gần"
+          },
+          {
+            "id": "b",
+            "text": "Có vật cản trên đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đèn phanh bật sáng đột ngột"
+          },
+          {
+            "id": "b",
+            "text": "Xe đi ra"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đèn phanh xe tải phía trước sáng"
+          },
+          {
+            "id": "b",
+            "text": "Đạp phanh dứt khoát nhưng êm, giữ khoảng cách để tranh vá chạm liên hoàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "scenarioId": 38,
+    "scenario": "Ban đêm xe ô tô tải ngược chiều bật đèn chiếu xa làm 2 xe máy phía trước giảm tốc độ.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sương mù tiếp"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy lách qua xe lớn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có xe tải che khuất"
+          },
+          {
+            "id": "b",
+            "text": "Có xe đỗ sát lề bên phải"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ bước ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy bất ngờ chui ra"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đèn phanh của 2 xe mô tô bắt đầu sáng"
+          },
+          {
+            "id": "b",
+            "text": "Không đi sát xe lớn, giữ khoảng cách và giảm tốc"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "scenarioId": 75,
+    "scenario": "Trẻ em đột ngột lao ra để nhặt quả bóng bị lăn ra đường.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ em sang đường"
+          },
+          {
+            "id": "b",
+            "text": "Đường ổ gà"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường uốn lượn"
+          },
+          {
+            "id": "b",
+            "text": "Khu dân cư"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ bước ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe chuyển sang làn khác"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi trẻ em chạy vào phần đường xe chạy"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn và nhường đường cho người đi bộ"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "scenarioId": 20,
+    "scenario": "Tài xế xe đang đỗ ven đường đi ra mở cửa xe tại khu vực đường hẹp.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe mở cửa trong khu đông"
+          },
+          {
+            "id": "b",
+            "text": "Xe khách tránh xe khác"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Công trường kéo dài"
+          },
+          {
+            "id": "b",
+            "text": "Nhiều xe đỗ hai bên đường"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có tín hiệu xin đường"
+          },
+          {
+            "id": "b",
+            "text": "Một xe mở cửa đột ngột"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe trắng đang đậu nhá đèn xi nhan trái"
+          },
+          {
+            "id": "b",
+            "text": "Đi chậm đều, giữ khoảng cách hai bên và sẵn sàng phanh"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "scenarioId": 69,
+    "scenario": "Xe con vào khúc cua lấn làn nguy hiểm va chạm với xe ngược chiều trên đường đồi núi.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe chạy nhanh trong đường cong"
+          },
+          {
+            "id": "b",
+            "text": "Xe con xin đường"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có làn đường nhập"
+          },
+          {
+            "id": "b",
+            "text": "Đường cong nguy hiểm"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe cứu thương tiến đến gần"
+          },
+          {
+            "id": "b",
+            "text": "Xe đối diện lao nhanh"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi phát hiện xe con đi ngược chiều ở khúc cua"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "scenarioId": 5,
+    "scenario": "Xe máy đang đi thẳng, đột ngột rẽ trái sang đường trước đầu xe bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường thi công tiếp"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy chuyển làn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giao cắt"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy đi sát vạch phân làn, không giữ hướng ổn định"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trẻ bước xuống đường không quan sát"
+          },
+          {
+            "id": "b",
+            "text": "Xe máy bất ngờ đánh lái sang làn của bạn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy đèn phanh xe mô tô bắt đầu sáng"
+          },
+          {
+            "id": "b",
+            "text": "Chủ động giảm tốc, giữ khoảng cách lệch sang phía an toàn để tránh va chạm"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "scenarioId": 16,
+    "scenario": "Xe ô tô từ đường nhánh bên trái bất ngờ đi nhanh ra có nguy cơ va chạm với xe bạn.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe từ đường nhánh đi ra"
+          },
+          {
+            "id": "b",
+            "text": "Sương mù dày"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đường nhập làn"
+          },
+          {
+            "id": "b",
+            "text": "Có giao lộ bên trái, tầm nhìn bị che"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dê có thể lao ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe từ bên trái tiến ra gần đường chính"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, quan sát sâu vào giao lộ và sẵn sàng dừng"
+          },
+          {
+            "id": "b",
+            "text": "Khi thấy xe màu xám xuất hiện bên trái"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "scenarioId": 4,
+    "scenario": "Xe con từ đường nhánh đi nhanh ra tại ngã ba không có tín hiệu giao thông .",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy vượt đèn"
+          },
+          {
+            "id": "b",
+            "text": "Xe con từ đường nhánh đi ra"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe phía trước bật xi nhan trái"
+          },
+          {
+            "id": "b",
+            "text": "Xuất hiện giao lộ hoặc đường nhánh nhỏ bên phải"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đầu xe con nhô ra, có xu hướng nhập vào đường chính"
+          },
+          {
+            "id": "b",
+            "text": "Xe khác lấn làn để tránh"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe con bắt đầu xuất hiện ở bên phải tại ngã ba bên phải"
+          },
+          {
+            "id": "b",
+            "text": "Nhả ga sớm, rà phanh nhẹ và sẵn sàng dừng nếu xe kia tiếp tục tiến ra"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "scenarioId": 49,
+    "scenario": "Ô tô phía trước phanh gấp do có xe tải tạt sang đột ngột vì gặp chướng ngại vật.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe tải chuyển làn"
+          },
+          {
+            "id": "b",
+            "text": "Đường đang thi công"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe lớn di chuyển gần làn"
+          },
+          {
+            "id": "b",
+            "text": "Xe tải phía sau có dấu hiệu tăng tốc"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe đối diện xuất hiện"
+          },
+          {
+            "id": "b",
+            "text": "Xe lấn sang làn của bạn"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Khi thấy xe tải bật xi nhan phải và chuyển làn sang làn đường bên phải ở làn đường xe con chạy"
+          },
+          {
+            "id": "b",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          }
+        ],
+        "correct": "b"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "scenarioId": 79,
+    "scenario": "Xe mô tô đi ra từ đường nhánh nguy hiểm phía sau xe buýt vừa đi qua.",
+    "items": [
+      {
+        "key": "ND",
+        "title": "Nội dung tình huống",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xe máy từ nhánh ra"
+          },
+          {
+            "id": "b",
+            "text": "Xe buýt vượt"
+          }
+        ],
+        "correct": "a"
+      },
+      {
+        "key": "GT",
+        "title": "Nhận biết gián tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Có trẻ gần đường"
+          },
+          {
+            "id": "b",
+            "text": "Có ngõ nhỏ"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "TT",
+        "title": "Nhận biết trực tiếp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Không nhìn rõ"
+          },
+          {
+            "id": "b",
+            "text": "Xe đi ra"
+          }
+        ],
+        "correct": "b"
+      },
+      {
+        "key": "XL",
+        "title": "Phương án xử lý",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giảm tốc, giữ khoảng cách an toàn"
+          },
+          {
+            "id": "b",
+            "text": "Khi bánh trước 02 xe mô tô đè bóng xe khách"
+          }
+        ],
+        "correct": "a"
+      }
+    ]
+  }
+]
