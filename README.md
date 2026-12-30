@@ -16,6 +16,12 @@ npm run build
 npm run lint
 ```
 
+## Deploy lên GitHub Pages
+
+Repository `DinhLamTruong/lean` dùng đường dẫn `/lean/` cho bản production. Workflow `.github/workflows/deploy.yml` tự chạy khi push lên `main` và deploy thư mục `dist`.
+
+Trong GitHub, mở **Settings → Pages → Build and deployment** và chọn **Source: GitHub Actions**. Sau đó push thay đổi lên `main` hoặc chạy workflow **Deploy to GitHub Pages** thủ công trong tab Actions. Website sẽ có tại `https://dinhlamtruong.github.io/lean/`.
+
 ## Dữ liệu và cách học
 
 Dữ liệu trong `src/data/questions.json` được trích từ tài liệu PDF được cung cấp. PDF ghi có **90 câu hỏi** và bảng đáp án; vì vậy ứng dụng chia thành bốn bộ cân bằng:
